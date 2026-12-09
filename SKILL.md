@@ -120,4 +120,4 @@ B2B 买家在每个决策阶段都有搜索行为，SEO/GEO 让你在整个漏�
 - 💬 Consulting: [@Iris_carrot on Telegram](https://t.me/Iris_carrot)
 - 🛒 Premium (templates + case studies): [Get on Gumroad](https://gingiris.gumroad.com/l/zaarcq)
 - 📦 Full Bundle ($249): [All 5 Playbooks](https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle)
-- 📚 40+ Free Playbooks: [gingiris.tools/skills](https://gingiris.tools/skills/)
+- 📚 40+ Free Playbooks: [tools.gingiris.com/skills](https://tools.gingiris.com/skills/)
