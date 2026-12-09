@@ -26,13 +26,21 @@ size_categories:
 - n<1K
 ---
 
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/b2b-saas-growth/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-b2b-growth"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-b2b-growth` · Free tool: [SaaS metrics calculator](https://tools.gingiris.com/tools/saas-metrics-calculator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-b2b-growth) · [Skill page](https://tools.gingiris.com/skills/b2b-saas-growth/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-b2b-growth) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 # 📈 Gingiris B2B SaaS Growth Playbook
 
 > **Full-lifecycle B2B SaaS growth from PMF validation to $10M ARR — PLG/SLG motion selection, affiliate marketing, channel partnerships.** Battle-tested with HeyGen, Deel, Vercel, Supabase, and AWS case studies. Built by Iris (生姜iris), Forbes Asia 30 Under 30.
 
 **[English](#english) | [中文](#中文版) | [日本語](#日本語) | [한국어](#한국어)**
 
-> 📌 **Note: this repo is a distribution mirror.** The canonical version of the playbook is maintained in the monorepo at **[gingiris-skills/skills/gingiris-b2b-growth](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-b2b-growth)** — start there for the latest revision. Landing page: [gingiris.tools](https://gingiris.tools)
+> 📌 **Note: this repo is a distribution mirror.** The canonical version of the playbook is maintained in the monorepo at **[gingiris-skills/skills/gingiris-b2b-growth](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-b2b-growth)** — start there for the latest revision. Landing page: [tools.gingiris.com](https://tools.gingiris.com)
 
 ## 📦 Install
 
@@ -161,12 +169,12 @@ A: Partner quality > partner quantity. The playbook covers how HeyGen and Deel v
 
 ## About the Author
 
-**Iris (生姜iris)** — Former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) ($10M raised, 60k+ GitHub stars). Forbes Asia 30 Under 30. Consulted 150+ AI startups across US, EU, and Asia on B2B growth strategy, PLG/SLG transitions, and international expansion (出海).
+**Iris (生姜iris)** — Former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) ($10M raised, 0→33K GitHub stars during Iris's tenure). Forbes Asia 30 Under 30. Consulted 150+ AI startups across US, EU, and Asia on B2B growth strategy, PLG/SLG transitions, and international expansion (出海).
 
-- Website: [gingiris.tools](https://gingiris.tools)
+- Website: [tools.gingiris.com](https://tools.gingiris.com)
 - Twitter/X: [@WeiYipei](https://x.com/WeiYipei)
 - Telegram: [@Iris_carrot](https://t.me/Iris_carrot)
-- Blog: [gingiris.tools](https://gingiris.tools/)
+- Blog: [tools.gingiris.com](https://tools.gingiris.com/)
 
 ---
 
